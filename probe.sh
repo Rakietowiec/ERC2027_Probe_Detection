@@ -214,7 +214,12 @@ ERC probe detector: train and check the model (v2 is the main one). Work folder:
   ./probe.sh reproduce          check the published v2 results: data + evaluate (val and test) + matlab-check
   ./probe.sh all                data, train, evaluate, export (+ matlab-check if MATLAB is installed)
 
-Gazebo sim tests (optional): ./sim.sh
+Gazebo sim tests (the same as ./sim.sh <step>; needs MATLAB and the sim set up, docs/setup_wsl.md):
+  ./probe.sh sim check          what the sim tests need
+  ./probe.sh sim offline        recorded flyover: colour vs YOLO against the Gazebo truth (no sim running)
+  ./probe.sh sim start          start the sim in 4 windows, wait for "Ready for takeoff"
+  ./probe.sh sim live [yolo|colour] [altitude]   fly the probe mission, then draw the proof
+  ./probe.sh sim stop           stop the sim
 EOF
 }
 
@@ -229,7 +234,8 @@ case "${1:-}" in
   reproduce) step_reproduce ;;
   all) step_data; step_train; step_evaluate; step_export
        if [ -n "$(matlab_path)" ]; then step_matlab_check; else echo "MATLAB not found: skipped matlab-check."; fi ;;
-  sim-*) die "the sim steps moved to ./sim.sh (run it with no arguments for the list)" ;;
+  sim) shift; exec "$REPO/sim.sh" "$@" ;;                           # ./probe.sh sim <step> = ./sim.sh <step>
+  sim-*) step=${1#sim-}; shift; exec "$REPO/sim.sh" "$step" "$@" ;;   # older names: sim-check, sim-live, ...
   ""|help|-h|--help) usage ;;
   *) usage; die "unknown step '$1'" ;;
 esac

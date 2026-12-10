@@ -119,6 +119,7 @@ by hand in CVAT. To label new photos, see `dataset_tools/README.md` ("How the la
 ## Sim tests (optional)
 `./sim.sh` tests the detector in the Gazebo sim. It needs MATLAB, the sim container and the team's sim repository
 checked out at `~/Dron_symulacja` (`docs/setup_wsl.md` sections 2-8).
+Everything also runs through the one script: `./probe.sh sim <step>` is the same as `./sim.sh <step>`.
 
 | Command | What it does |
 |---|---|
