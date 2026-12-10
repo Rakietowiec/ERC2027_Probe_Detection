@@ -1,0 +1,4 @@
+YOLO v2: 12 frames, 9 with marker, 24 detections, 3 probes reported
+reported N+1.381 E+0.245 (9 detections, 3 waypoints, sector A1) -> probe_3, error 3.9 cm
+reported N-0.718 E+0.727 (9 detections, 3 waypoints, sector B3) -> probe_2, error 5.3 cm
+reported N+0.317 E-1.261 (6 detections, 2 waypoints, sector D1) -> probe_1, error 3.4 cm

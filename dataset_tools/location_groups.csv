@@ -1,0 +1,17 @@
+# Clips shot around the same point (same scene) -> one location; a location never spans two splits.
+# Clips not listed here are grouped by the ground name in their folder (e.g. probe_trawa_1 + probe_trawa_brak_1).
+# Decided 5 Dec 2026 from clip timing + images (see dataset_tools/README.md).
+session,clip,location
+S1,probe_9,spot9-10
+S1,probe_10,spot9-10
+S1,probe_brak_1,spot9-10
+S4,probe_sesja4_asfalt_1,asfalt_1
+S4,probe_sesja4_brak_asfalt_1,asfalt_1
+S4,probe_sesja4_asfalt_2,asfalt_2
+S4,probe_sesja4_brak_asfalt_2,asfalt_2
+S4,probe_sesja4_slupek_1,slupek_1
+S4,probe_sesja4_brak_slupek_1,slupek_1
+S4,probe_sesja4_slupek_2,parking
+S4,probe_sesja4_niebieskie_1,parking
+S4,probe_sesja4_niebieskie_brak_1,parking
+S4,probe_sesja4_niebieskie_brak_2,parking

@@ -1,0 +1,8 @@
+[Warning: Graphics acceleration hardware is unavailable. Graphics quality and
+performance might be diminished. See <a
+href="https://www.mathworks.com/support/requirements/matlab-system-requirements.html">MATLAB
+System Requirements</a>.] 
+YOLO v2: 12 frames, 9 with marker, 24 detections, 3 probes reported
+reported N+0.629 E+0.581 (9 detections, 3 waypoints, sector A3) -> probe_3, error 78.9 cm
+reported N+0.888 E-0.570 (9 detections, 3 waypoints, sector D3) -> probe_1, error 91.1 cm
+reported N+0.049 E-1.584 (6 detections, 2 waypoints, sector ) -> probe_1, error 40.8 cm

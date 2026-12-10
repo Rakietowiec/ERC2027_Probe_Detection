@@ -1,0 +1,10 @@
+photos 210 | detected by both 133, only Python 0, only MATLAB 0
+centre difference MATLAB vs Python (px): median 0.001, max 0.006
+confidence difference: median 0.0003, max 0.0014
+  worst: S2_asfalt_probe_1_000004.png  0.006 px, conf 0.840
+  worst: S4_slupek_probe_1_000021.png  0.003 px, conf 0.765
+  worst: S1_spot5_probe_1_000014.png  0.003 px, conf 0.837
+  worst: S4_slupek_probe_1_000026.png  0.003 px, conf 0.429
+  worst: S4_slupek_probe_1_000018.png  0.003 px, conf 0.561
+MATLAB time per photo: 205 ms (first call includes loading the network)
+true -> MATLAB DETECTOR MATCHES PYTHON

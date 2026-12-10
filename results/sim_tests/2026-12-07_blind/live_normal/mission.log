@@ -1,0 +1,41 @@
+detector: @(I)detectProbePixelsYolo(I,struct('model','/home/rakietowiec/probe_fresh2/models/probe_obb_v2_480x640.onnx'))
+Server: (argc: 5) (argv[0]: /home/rakietowiec/toolbox/ros/bin/glnxa64/libmwros2server) started (pid: 137652)
+Current directory: "/home/rakietowiec/probe_fresh2"
+DroneControllerMATLAB: czekam na serwery akcji (/knr_hardware/*)...
+DroneControllerMATLAB: gotowy.
+detector ready (56.4 s)
+Goal with GoalUUID a97ca75f-20bc-e1a0-5576-083e2e2560e9 accepted by server, waiting for result!
+Akcja Arm: status=1 result=1
+Takeoff 3.5 m
+Goal with GoalUUID 17e319fd-804d-af37-e7c8-25bad40b5fa7 accepted by server, waiting for result!
+Akcja Takeoff: status=1 result=1
+Goto rel N:0.0 E:0.0 D:0.0
+Goal with GoalUUID e7fda2f0-bde6-ad0b-3b82-898ca24e9506 accepted by server, waiting for result!
+Akcja GotoRelative: status=1 result=1
+waypoint 1 frame 1: image stamp 204.968000000
+waypoint 1 frame 2: image stamp 205.836000000
+waypoint 1 frame 3: image stamp 206.168000000
+Goto rel N:0.0 E:1.5 D:0.0
+Goal with GoalUUID 389cdc7d-1076-da76-e79f-3b61b31982f9 accepted by server, waiting for result!
+Akcja GotoRelative: status=1 result=1
+waypoint 2 frame 1: image stamp 217.800000000
+waypoint 2 frame 2: image stamp 218.168000000
+waypoint 2 frame 3: image stamp 218.568000000
+Goto rel N:0.0 E:-3.0 D:0.0
+Goal with GoalUUID 74edfda4-973f-73b6-baac-5be1698c5008 accepted by server, waiting for result!
+Akcja GotoRelative: status=1 result=1
+waypoint 3 frame 1: image stamp 228.000000000
+waypoint 3 frame 2: image stamp 228.436000000
+waypoint 3 frame 3: image stamp 228.800000000
+Goto rel N:0.0 E:1.5 D:0.0
+Goal with GoalUUID 6d99c74d-9457-8075-6235-5cdd5f72b7aa accepted by server, waiting for result!
+Akcja GotoRelative: status=1 result=1
+waypoint 4 frame 1: image stamp 236.168000000
+waypoint 4 frame 2: image stamp 236.568000000
+waypoint 4 frame 3: image stamp 236.900000000
+frames: 12 distinct (0 repeats skipped), with marker: 9, detections: 24
+probe 1: N=+1.37 E=+0.25 -> A1  (9 detections, 3 waypoints)
+probe 2: N=-0.71 E=+0.72 -> B3  (9 detections, 3 waypoints)
+probe 3: N=+0.33 E=-1.28 -> D1  (6 detections, 2 waypoints)
+Server: ending (pid: 137652)
+=== LIVE DONE

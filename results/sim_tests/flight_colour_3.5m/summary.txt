@@ -1,0 +1,4 @@
+colour: 12 frames, 9 with marker, 24 detections, 3 probes reported
+reported N+1.391 E+0.255 (9 detections, 3 waypoints, sector A1) -> probe_3, error 5.0 cm
+reported N-0.717 E+0.719 (9 detections, 3 waypoints, sector B3) -> probe_2, error 4.7 cm
+reported N+0.333 E-1.296 (6 detections, 2 waypoints, sector D1) -> probe_1, error 0.5 cm

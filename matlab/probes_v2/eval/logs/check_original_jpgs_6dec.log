@@ -1,0 +1,10 @@
+photos 210 | detected by both 133, only Python 0, only MATLAB 0
+centre difference MATLAB vs Python (px): median 0.086, max 0.616
+confidence difference: median 0.0005, max 0.0506
+  worst: S2_asfalt_probe_1_000008.jpg  0.616 px, conf 0.854
+  worst: S2_asfalt_probe_1_000001.jpg  0.595 px, conf 0.861
+  worst: S3_kostka_probe_1_000010.jpg  0.379 px, conf 0.792
+  worst: S3_kostka_probe_1_000014.jpg  0.238 px, conf 0.796
+  worst: S2_asfalt_probe_1_000004.jpg  0.224 px, conf 0.840
+MATLAB time per photo: 207 ms (first call includes loading the network)
+false -> MISMATCH, see above

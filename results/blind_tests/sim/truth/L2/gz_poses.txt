@@ -1,0 +1,45 @@
+## probe_1
+
+Requesting state for world [ERC_test]...
+
+Model: [29]
+  - Name: probe_1
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [0.868000 -1.385900 0.004851]
+    [1.817170 0.105541 1.543700]
+## probe_2
+
+Requesting state for world [ERC_test]...
+
+Model: [37]
+  - Name: probe_2
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [1.387100 0.838403 0.004851]
+    [1.817470 0.116048 -1.158700]
+## probe_3
+
+Requesting state for world [ERC_test]...
+
+Model: [45]
+  - Name: probe_3
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [-0.455200 0.499200 0.004851]
+    [1.817090 0.102430 -3.022500]
+## aruco_liftoff
+
+Requesting state for world [ERC_test]...
+
+Model: [23]
+  - Name: aruco_liftoff
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [0.000000 0.000000 0.010000]
+    [0.000000 -0.000000 0.000000]
+## x500_mono_cam_down_0
+
+Requesting state for world [ERC_test]...
+
+Model: [55]
+  - Name: x500_mono_cam_down_0
+  - Pose [ XYZ (m) ] [ RPY (rad) ]:
+    [-0.000000 -0.000000 -0.013000]
+    [-0.000000 0.000000 -0.000000]

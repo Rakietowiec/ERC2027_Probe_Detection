@@ -1,0 +1,12 @@
+# Python packages for training and evaluating the probe detector (installed by wsl_setup/15_yolo_env.sh into ~/yolo-venv).
+# These are the versions detectors v1 and v2 were trained and scored with (Dec 2026, Python 3.10, CUDA 13.0 wheel of torch);
+# ./probe.sh setup warns if the installed versions differ. The full environment of the original laptop is in
+# results/detector_v2/evidence/pip_freeze_yolo-venv.txt.
+torch==2.14.1
+torchvision==0.29.2
+ultralytics==8.4.227
+onnx==1.23.2
+onnxslim==0.1.99
+onnxruntime==1.23.2
+numpy==2.2.6
+opencv-python==5.1.0.95

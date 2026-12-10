@@ -1,0 +1,41 @@
+detector: detectProbePixelsColour
+Server: (argc: 5) (argv[0]: /home/rakietowiec/toolbox/ros/bin/glnxa64/libmwros2server) started (pid: 78765)
+Current directory: "/mnt/c/Users/pdwan/knr_wsl_setup"
+DroneControllerMATLAB: czekam na serwery akcji (/knr_hardware/*)...
+DroneControllerMATLAB: gotowy.
+detector ready (0.5 s)
+Goal with GoalUUID 708ee71b-8aa6-fea2-8f45-b2a48c0d390b accepted by server, waiting for result!
+Akcja Arm: status=1 result=1
+Takeoff 3.5 m
+Goal with GoalUUID 8ee11541-947a-5e97-f3f9-e1da4ba7179a accepted by server, waiting for result!
+Akcja Takeoff: status=1 result=1
+Goto rel N:0.0 E:0.0 D:0.0
+Goal with GoalUUID 8d274345-8635-58db-9b5b-a64ad48e513a accepted by server, waiting for result!
+Akcja GotoRelative: status=1 result=1
+waypoint 1 frame 1: image stamp 164.500000000
+waypoint 1 frame 2: image stamp 165.036000000
+waypoint 1 frame 3: image stamp 165.336000000
+Goto rel N:0.0 E:1.5 D:0.0
+Goal with GoalUUID 1685ec2c-1f0f-5617-5862-c9a41280dd38 accepted by server, waiting for result!
+Akcja GotoRelative: status=1 result=1
+waypoint 2 frame 1: image stamp 173.636000000
+waypoint 2 frame 2: image stamp 174.036000000
+waypoint 2 frame 3: image stamp 174.568000000
+Goto rel N:0.0 E:-3.0 D:0.0
+Goal with GoalUUID d7b8a9f4-9788-827c-b6ec-06202ee1abce accepted by server, waiting for result!
+Akcja GotoRelative: status=1 result=1
+waypoint 3 frame 1: image stamp 182.436000000
+waypoint 3 frame 2: image stamp 182.936000000
+waypoint 3 frame 3: image stamp 183.336000000
+Goto rel N:0.0 E:1.5 D:0.0
+Goal with GoalUUID 2bdf86dc-2423-f0c4-5181-3926e7d14aab accepted by server, waiting for result!
+Akcja GotoRelative: status=1 result=1
+waypoint 4 frame 1: image stamp 190.468000000
+waypoint 4 frame 2: image stamp 190.800000000
+waypoint 4 frame 3: image stamp 191.300000000
+frames: 12 distinct (0 repeats skipped), with marker: 9, detections: 24
+probe 1: N=+1.39 E=+0.26 -> A1  (9 detections, 3 waypoints)
+probe 2: N=-0.72 E=+0.72 -> B3  (9 detections, 3 waypoints)
+probe 3: N=+0.33 E=-1.30 -> D1  (6 detections, 2 waypoints)
+Server: ending (pid: 78765)
+=== LIVE DONE

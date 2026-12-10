@@ -1,0 +1,10 @@
+# Keep the probe-detector scripts with Linux line endings and the label data byte-exact, so a clone made with Git for Windows still runs in WSL and passes the dataset checksums.
+probe.sh text eol=lf
+sim.sh text eol=lf
+wsl_setup/** text eol=lf
+dataset_tools/**/*.py text eol=lf
+dataset_tools/**/*.sh text eol=lf
+matlab/probes_v2/**/*.m text eol=lf
+matlab/probes_v2/**/*.py text eol=lf
+wsl_setup/windows/** -text
+data/probe_photos/** -text

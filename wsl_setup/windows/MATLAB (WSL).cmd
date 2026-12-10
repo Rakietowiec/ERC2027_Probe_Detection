@@ -1,0 +1,3 @@
+@echo off
+echo Starting the WSL MATLAB R2026a (the one used with the sim)...
+start "" wsl -d Ubuntu-24.04 -e bash -lc "export CC=/usr/bin/gcc-12 CXX=/usr/bin/g++-12; $(command -v matlab || ls ~/MATLAB/R2026a/bin/matlab ~/bin/matlab 2>/dev/null | head -1) -desktop"

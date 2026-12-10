@@ -1,0 +1,3 @@
+detector                         found        false alarms   extra  centre err median/90%/max px
+v1_colour_as_written              64/128 ( 50.0%)   15/65    1138   1.0 / 2.3 / 8.1
+yolo_v2_matlab                   122/128 ( 95.3%)    1/65       0   0.9 / 3.1 / 12.7

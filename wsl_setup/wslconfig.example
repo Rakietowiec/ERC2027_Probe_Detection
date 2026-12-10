@@ -1,0 +1,7 @@
+[wsl2]
+memory=10GB
+swap=8GB
+
+[experimental]
+# give memory that WSL no longer uses (e.g. disk cache) back to Windows
+autoMemoryReclaim=gradual

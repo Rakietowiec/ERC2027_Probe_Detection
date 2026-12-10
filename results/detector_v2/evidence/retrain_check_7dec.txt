@@ -1,0 +1,15 @@
+Full retrain with ./probe.sh train from a fresh copy of the repo as it was at about 01:50 CET on 7 Dec 2026 (after the v2-labels fix), on the training laptop (RTX 2050), 01:56-02:52 CET:
+### data
+### evaluate v2
+TOTAL: 133/143 markers found, 0/67 false alarms on photos with no marker
+### full train
+Mon Dec  7 01:56:25 AM CET 2026
+=== VAL  mAP50=0.879  mAP50-95=0.529  P=0.943  R=0.853
+=== TRAINING DONE /home/rakietowiec/yolo_runs_fresh/v2_retrain_20261207_0156/weights/best.pt
+Mon Dec  7 02:51:57 AM CET 2026
+### evaluate run
+TOTAL: 133/143 markers found, 0/67 false alarms on photos with no marker
+   found only by v2_retrain_20261207_0156: 0, only by v2: 0; one-sided McNemar p(v2_retrain_20261207_0156 better) = 1.000, p(v2_retrain_20261207_0156 worse) = 1.000
+4. verdict for v2_retrain_20261207_0156 vs v2: found no meaningful difference; false alarms no meaningful difference; centre error no meaningful difference => tie on all three: no evidence that either model is better (for v2 vs v3 the protocol chose the new model on a tie, results/detector_v3/PROTOCOL.md; for a plain retrain, a tie means it reproduces v2)
+### weights vs v2
+tensors identical: 792/792 (v2 has 792); max abs diff: 0

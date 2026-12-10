@@ -1,0 +1,10 @@
+Check of the 12 frames each live flight saved (Windows MATLAB, 7 Dec 2026, reading the frames and logs on the laptop):
+pairwise isequal() of the decoded pixels, the camera time stamps the mission logged for each frame it kept, and the
+smallest gap between two frames kept at the same waypoint (the mission now requires at least 0.3 s).
+
+colour_3.5m  files 12  identical pairs 0  stamps 12  increasing 1  min gap within waypoint 0.300 s  timeouts 0 | frames: 12 distinct (0 repeats skipped), with marker: 9, detections: 24
+yolo_3.5m    files 12  identical pairs 0  stamps 12  increasing 1  min gap within waypoint 0.400 s  timeouts 0 | frames: 12 distinct (0 repeats skipped), with marker: 9, detections: 24
+yolo_5m      files 12  identical pairs 0  stamps 12  increasing 1  min gap within waypoint 0.400 s  timeouts 0 | frames: 12 distinct (0 repeats skipped), with marker: 12, detections: 33
+yolo_2.5m    files 12  identical pairs 0  stamps 12  increasing 1  min gap within waypoint 0.336 s  timeouts 0 | frames: 12 distinct (0 repeats skipped), with marker: 9, detections: 24
+
+"timeouts" = "no new image within 5 s" lines in the log. Stamps are sim time in seconds.

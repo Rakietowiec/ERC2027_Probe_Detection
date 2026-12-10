@@ -1,0 +1,6 @@
+test: 193 photos, weights probe_obb_v2.pt
+f=1.00: probe long side median 31.4 px at 507 px width | found 123/128 = 96 % | false alarms 1/65
+f=0.75: probe long side median 23.6 px at 507 px width | found 114/128 = 89 % | false alarms 2/65
+f=0.60: probe long side median 18.9 px at 507 px width | found 97/128 = 76 % | false alarms 6/65
+f=0.50: probe long side median 15.7 px at 507 px width | found 88/128 = 69 % | false alarms 3/65
+f=0.40: probe long side median 12.6 px at 507 px width | found 53/128 = 41 % | false alarms 1/65

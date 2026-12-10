@@ -1,0 +1,662 @@
+session,split,location,new_name,probe_in_clip,dump,clip,file,idx
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot10_probe_1_000001.jpg,1,knr_zdjecia,probe_10,000001_1795780082.626.jpg,1
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot10_probe_1_000007.jpg,1,knr_zdjecia,probe_10,000007_1795780088.525.jpg,7
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot10_probe_1_000011.jpg,1,knr_zdjecia,probe_10,000011_1795780092.525.jpg,11
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot10_probe_1_000014.jpg,1,knr_zdjecia,probe_10,000014_1795780095.525.jpg,14
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot10_probe_1_000017.jpg,1,knr_zdjecia,probe_10,000017_1795780098.525.jpg,17
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot10_probe_1_000020.jpg,1,knr_zdjecia,probe_10,000020_1795780101.524.jpg,20
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot10_probe_1_000022.jpg,1,knr_zdjecia,probe_10,000022_1795780103.524.jpg,22
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot10_probe_1_000024.jpg,1,knr_zdjecia,probe_10,000024_1795780105.524.jpg,24
+S1_2026-11-27_1234-1249_midday,train,spot3,S1_spot3_probe_1_000001.jpg,1,knr_zdjecia,probe_3,000001_1795779283.056.jpg,1
+S1_2026-11-27_1234-1249_midday,train,spot3,S1_spot3_probe_1_000006.jpg,1,knr_zdjecia,probe_3,000006_1795779287.895.jpg,6
+S1_2026-11-27_1234-1249_midday,train,spot3,S1_spot3_probe_1_000008.jpg,1,knr_zdjecia,probe_3,000008_1795779289.695.jpg,8
+S1_2026-11-27_1234-1249_midday,train,spot3,S1_spot3_probe_1_000012.jpg,1,knr_zdjecia,probe_3,000012_1795779293.695.jpg,12
+S1_2026-11-27_1234-1249_midday,train,spot3,S1_spot3_probe_1_000015.jpg,1,knr_zdjecia,probe_3,000015_1795779296.695.jpg,15
+S1_2026-11-27_1234-1249_midday,train,spot3,S1_spot3_probe_1_000017.jpg,1,knr_zdjecia,probe_3,000017_1795779298.794.jpg,17
+S1_2026-11-27_1234-1249_midday,train,spot3,S1_spot3_probe_1_000020.jpg,1,knr_zdjecia,probe_3,000020_1795779301.695.jpg,20
+S1_2026-11-27_1234-1249_midday,train,spot3,S1_spot3_probe_1_000023.jpg,1,knr_zdjecia,probe_3,000023_1795779304.794.jpg,23
+S1_2026-11-27_1234-1249_midday,train,spot4,S1_spot4_probe_1_000001.jpg,1,knr_zdjecia,probe_4,000001_1795779338.793.jpg,1
+S1_2026-11-27_1234-1249_midday,train,spot4,S1_spot4_probe_1_000004.jpg,1,knr_zdjecia,probe_4,000004_1795779341.793.jpg,4
+S1_2026-11-27_1234-1249_midday,train,spot4,S1_spot4_probe_1_000011.jpg,1,knr_zdjecia,probe_4,000011_1795779348.694.jpg,11
+S1_2026-11-27_1234-1249_midday,train,spot4,S1_spot4_probe_1_000015.jpg,1,knr_zdjecia,probe_4,000015_1795779352.694.jpg,15
+S1_2026-11-27_1234-1249_midday,train,spot4,S1_spot4_probe_1_000018.jpg,1,knr_zdjecia,probe_4,000018_1795779355.693.jpg,18
+S1_2026-11-27_1234-1249_midday,train,spot4,S1_spot4_probe_1_000029.jpg,1,knr_zdjecia,probe_4,000029_1795779366.792.jpg,29
+S1_2026-11-27_1234-1249_midday,train,spot4,S1_spot4_probe_1_000031.jpg,1,knr_zdjecia,probe_4,000031_1795779368.792.jpg,31
+S1_2026-11-27_1234-1249_midday,train,spot4,S1_spot4_probe_1_000035.jpg,1,knr_zdjecia,probe_4,000035_1795779372.791.jpg,35
+S1_2026-11-27_1234-1249_midday,train,spot4,S1_spot4_probe_1_000037.jpg,1,knr_zdjecia,probe_4,000037_1795779374.791.jpg,37
+S1_2026-11-27_1234-1249_midday,val,spot5,S1_spot5_probe_1_000001.jpg,1,knr_zdjecia,probe_5,000001_1795779402.488.jpg,1
+S1_2026-11-27_1234-1249_midday,val,spot5,S1_spot5_probe_1_000004.jpg,1,knr_zdjecia,probe_5,000004_1795779405.388.jpg,4
+S1_2026-11-27_1234-1249_midday,val,spot5,S1_spot5_probe_1_000008.jpg,1,knr_zdjecia,probe_5,000008_1795779409.486.jpg,8
+S1_2026-11-27_1234-1249_midday,val,spot5,S1_spot5_probe_1_000016.jpg,1,knr_zdjecia,probe_5,000016_1795779417.485.jpg,16
+S1_2026-11-27_1234-1249_midday,val,spot5,S1_spot5_probe_1_000022.jpg,1,knr_zdjecia,probe_5,000022_1795779423.484.jpg,22
+S1_2026-11-27_1234-1249_midday,val,spot5,S1_spot5_probe_1_000028.jpg,1,knr_zdjecia,probe_5,000028_1795779429.483.jpg,28
+S1_2026-11-27_1234-1249_midday,val,spot5,S1_spot5_probe_1_000034.jpg,1,knr_zdjecia,probe_5,000034_1795779435.482.jpg,34
+S1_2026-11-27_1234-1249_midday,test,spot6,S1_spot6_probe_1_000001.jpg,1,knr_zdjecia,probe_6,000001_1795779533.872.jpg,1
+S1_2026-11-27_1234-1249_midday,test,spot6,S1_spot6_probe_1_000007.jpg,1,knr_zdjecia,probe_6,000007_1795779539.772.jpg,7
+S1_2026-11-27_1234-1249_midday,test,spot6,S1_spot6_probe_1_000009.jpg,1,knr_zdjecia,probe_6,000009_1795779541.871.jpg,9
+S1_2026-11-27_1234-1249_midday,test,spot6,S1_spot6_probe_1_000018.jpg,1,knr_zdjecia,probe_6,000018_1795779550.870.jpg,18
+S1_2026-11-27_1234-1249_midday,test,spot6,S1_spot6_probe_1_000021.jpg,1,knr_zdjecia,probe_6,000021_1795779553.870.jpg,21
+S1_2026-11-27_1234-1249_midday,test,spot6,S1_spot6_probe_1_000027.jpg,1,knr_zdjecia,probe_6,000027_1795779559.870.jpg,27
+S1_2026-11-27_1234-1249_midday,test,spot6,S1_spot6_probe_1_000032.jpg,1,knr_zdjecia,probe_6,000032_1795779564.869.jpg,32
+S1_2026-11-27_1234-1249_midday,train,spot7,S1_spot7_probe_1_000001.jpg,1,knr_zdjecia,probe_7,000001_1795779614.465.jpg,1
+S1_2026-11-27_1234-1249_midday,train,spot7,S1_spot7_probe_1_000011.jpg,1,knr_zdjecia,probe_7,000011_1795779624.464.jpg,11
+S1_2026-11-27_1234-1249_midday,train,spot7,S1_spot7_probe_1_000014.jpg,1,knr_zdjecia,probe_7,000014_1795779627.464.jpg,14
+S1_2026-11-27_1234-1249_midday,train,spot7,S1_spot7_probe_1_000016.jpg,1,knr_zdjecia,probe_7,000016_1795779629.464.jpg,16
+S1_2026-11-27_1234-1249_midday,train,spot7,S1_spot7_probe_1_000020.jpg,1,knr_zdjecia,probe_7,000020_1795779633.460.jpg,20
+S1_2026-11-27_1234-1249_midday,train,spot7,S1_spot7_probe_1_000023.jpg,1,knr_zdjecia,probe_7,000023_1795779636.464.jpg,23
+S1_2026-11-27_1234-1249_midday,train,spot7,S1_spot7_probe_1_000029.jpg,1,knr_zdjecia,probe_7,000029_1795779642.463.jpg,29
+S1_2026-11-27_1234-1249_midday,train,spot7,S1_spot7_probe_1_000039.jpg,1,knr_zdjecia,probe_7,000039_1795779652.462.jpg,39
+S1_2026-11-27_1234-1249_midday,train,spot7,S1_spot7_probe_1_000045.jpg,1,knr_zdjecia,probe_7,000045_1795779658.461.jpg,45
+S1_2026-11-27_1234-1249_midday,train,spot8,S1_spot8_probe_1_000001.jpg,1,knr_zdjecia,probe_8,000001_1795779911.739.jpg,1
+S1_2026-11-27_1234-1249_midday,train,spot8,S1_spot8_probe_1_000003.jpg,1,knr_zdjecia,probe_8,000003_1795779913.639.jpg,3
+S1_2026-11-27_1234-1249_midday,train,spot8,S1_spot8_probe_1_000006.jpg,1,knr_zdjecia,probe_8,000006_1795779916.639.jpg,6
+S1_2026-11-27_1234-1249_midday,train,spot8,S1_spot8_probe_1_000008.jpg,1,knr_zdjecia,probe_8,000008_1795779918.639.jpg,8
+S1_2026-11-27_1234-1249_midday,train,spot8,S1_spot8_probe_1_000012.jpg,1,knr_zdjecia,probe_8,000012_1795779922.638.jpg,12
+S1_2026-11-27_1234-1249_midday,train,spot8,S1_spot8_probe_1_000016.jpg,1,knr_zdjecia,probe_8,000016_1795779926.638.jpg,16
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot9_probe_1_000001.jpg,1,knr_zdjecia,probe_9,000001_1795779964.536.jpg,1
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot9_probe_1_000003.jpg,1,knr_zdjecia,probe_9,000003_1795779966.435.jpg,3
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot9_probe_1_000006.jpg,1,knr_zdjecia,probe_9,000006_1795779969.534.jpg,6
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot9_probe_1_000014.jpg,1,knr_zdjecia,probe_9,000014_1795779977.434.jpg,14
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot9_probe_1_000020.jpg,1,knr_zdjecia,probe_9,000020_1795779983.434.jpg,20
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot9_probe_1_000022.jpg,1,knr_zdjecia,probe_9,000022_1795779985.433.jpg,22
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot9_probe_1_000026.jpg,1,knr_zdjecia,probe_9,000026_1795779989.533.jpg,26
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000001.jpg,0,knr_zdjecia,probe_brak_1,000001_1795780138.343.jpg,1
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000002.jpg,0,knr_zdjecia,probe_brak_1,000002_1795780138.921.jpg,2
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000004.jpg,0,knr_zdjecia,probe_brak_1,000004_1795780139.921.jpg,4
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000006.jpg,0,knr_zdjecia,probe_brak_1,000006_1795780140.922.jpg,6
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000007.jpg,0,knr_zdjecia,probe_brak_1,000007_1795780141.521.jpg,7
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000009.jpg,0,knr_zdjecia,probe_brak_1,000009_1795780142.521.jpg,9
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000011.jpg,0,knr_zdjecia,probe_brak_1,000011_1795780143.521.jpg,11
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000013.jpg,0,knr_zdjecia,probe_brak_1,000013_1795780144.521.jpg,13
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000015.jpg,0,knr_zdjecia,probe_brak_1,000015_1795780145.421.jpg,15
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000017.jpg,0,knr_zdjecia,probe_brak_1,000017_1795780146.421.jpg,17
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000019.jpg,0,knr_zdjecia,probe_brak_1,000019_1795780147.421.jpg,19
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000021.jpg,0,knr_zdjecia,probe_brak_1,000021_1795780148.520.jpg,21
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000022.jpg,0,knr_zdjecia,probe_brak_1,000022_1795780149.020.jpg,22
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000024.jpg,0,knr_zdjecia,probe_brak_1,000024_1795780150.021.jpg,24
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000025.jpg,0,knr_zdjecia,probe_brak_1,000025_1795780150.420.jpg,25
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000027.jpg,0,knr_zdjecia,probe_brak_1,000027_1795780151.521.jpg,27
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000028.jpg,0,knr_zdjecia,probe_brak_1,000028_1795780152.020.jpg,28
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000030.jpg,0,knr_zdjecia,probe_brak_1,000030_1795780153.020.jpg,30
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000031.jpg,0,knr_zdjecia,probe_brak_1,000031_1795780153.420.jpg,31
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000033.jpg,0,knr_zdjecia,probe_brak_1,000033_1795780154.420.jpg,33
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000035.jpg,0,knr_zdjecia,probe_brak_1,000035_1795780155.520.jpg,35
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000037.jpg,0,knr_zdjecia,probe_brak_1,000037_1795780156.520.jpg,37
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000039.jpg,0,knr_zdjecia,probe_brak_1,000039_1795780157.420.jpg,39
+S1_2026-11-27_1234-1249_midday,train,spot9-10,S1_spot1_bg_1_000041.jpg,0,knr_zdjecia,probe_brak_1,000041_1795780158.520.jpg,41
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000001.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000001_1796048550.079.jpg,1
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000003.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000003_1796048552.159.jpg,3
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000005.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000005_1796048554.259.jpg,5
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000009.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000009_1796048558.259.jpg,9
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000011.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000011_1796048560.159.jpg,11
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000013.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000013_1796048562.257.jpg,13
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000016.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000016_1796048565.358.jpg,16
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000019.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000019_1796048568.257.jpg,19
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000022.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000022_1796048571.257.jpg,22
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000024.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000024_1796048573.156.jpg,24
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000026.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000026_1796048575.356.jpg,26
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000029.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000029_1796048578.256.jpg,29
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_probe_1_000031.jpg,1,30.11 15.00-16.00,probe_asfalt_1,000031_1796048580.156.jpg,31
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_bg_1_000001.jpg,0,30.11 15.00-16.00,probe_asfalt_brak_1,000001_1796048597.274.jpg,1
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_bg_1_000003.jpg,0,30.11 15.00-16.00,probe_asfalt_brak_1,000003_1796048599.354.jpg,3
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_bg_1_000006.jpg,0,30.11 15.00-16.00,probe_asfalt_brak_1,000006_1796048602.353.jpg,6
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_bg_1_000009.jpg,0,30.11 15.00-16.00,probe_asfalt_brak_1,000009_1796048605.553.jpg,9
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_bg_1_000011.jpg,0,30.11 15.00-16.00,probe_asfalt_brak_1,000011_1796048607.353.jpg,11
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_bg_1_000013.jpg,0,30.11 15.00-16.00,probe_asfalt_brak_1,000013_1796048609.452.jpg,13
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_bg_1_000015.jpg,0,30.11 15.00-16.00,probe_asfalt_brak_1,000015_1796048611.452.jpg,15
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_bg_1_000020.jpg,0,30.11 15.00-16.00,probe_asfalt_brak_1,000020_1796048616.351.jpg,20
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_bg_1_000022.jpg,0,30.11 15.00-16.00,probe_asfalt_brak_1,000022_1796048618.452.jpg,22
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_bg_1_000026.jpg,0,30.11 15.00-16.00,probe_asfalt_brak_1,000026_1796048622.451.jpg,26
+S2_2026-11-30_1513-1529_dusk,val,asfalt,S2_asfalt_bg_1_000028.jpg,0,30.11 15.00-16.00,probe_asfalt_brak_1,000028_1796048624.351.jpg,28
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_probe_1_000001.jpg,1,30.11 15.00-16.00,probe_chodnik_1,000001_1796048130.940.jpg,1
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_probe_1_000004.jpg,1,30.11 15.00-16.00,probe_chodnik_1,000004_1796048133.920.jpg,4
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_probe_1_000007.jpg,1,30.11 15.00-16.00,probe_chodnik_1,000007_1796048137.120.jpg,7
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_probe_1_000010.jpg,1,30.11 15.00-16.00,probe_chodnik_1,000010_1796048140.118.jpg,10
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_probe_1_000014.jpg,1,30.11 15.00-16.00,probe_chodnik_1,000014_1796048144.020.jpg,14
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_probe_1_000018.jpg,1,30.11 15.00-16.00,probe_chodnik_1,000018_1796048147.920.jpg,18
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_probe_1_000021.jpg,1,30.11 15.00-16.00,probe_chodnik_1,000021_1796048150.920.jpg,21
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_probe_1_000028.jpg,1,30.11 15.00-16.00,probe_chodnik_1,000028_1796048157.921.jpg,28
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_probe_1_000032.jpg,1,30.11 15.00-16.00,probe_chodnik_1,000032_1796048161.920.jpg,32
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000001.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000001_1796048204.327.jpg,1
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000002.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000002_1796048204.807.jpg,2
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000004.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000004_1796048205.906.jpg,4
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000006.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000006_1796048206.906.jpg,6
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000007.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000007_1796048207.406.jpg,7
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000009.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000009_1796048208.407.jpg,9
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000011.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000011_1796048209.405.jpg,11
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000013.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000013_1796048210.405.jpg,13
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000014.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000014_1796048210.905.jpg,14
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000016.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000016_1796048211.905.jpg,16
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000017.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000017_1796048212.405.jpg,17
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000019.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000019_1796048213.404.jpg,19
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000020.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000020_1796048213.904.jpg,20
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000022.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000022_1796048214.904.jpg,22
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000024.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000024_1796048215.904.jpg,24
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000026.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000026_1796048217.004.jpg,26
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000028.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000028_1796048218.003.jpg,28
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000030.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000030_1796048219.102.jpg,30
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000031.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000031_1796048219.600.jpg,31
+S2_2026-11-30_1513-1529_dusk,train,chodnik,S2_chodnik_bg_1_000033.jpg,0,30.11 15.00-16.00,probe_chodnik_brak_1,000033_1796048220.403.jpg,33
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_probe_1_000001.jpg,1,30.11 15.00-16.00,probe_kostka_1,000001_1796048717.763.jpg,1
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_probe_1_000003.jpg,1,30.11 15.00-16.00,probe_kostka_1,000003_1796048719.743.jpg,3
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_probe_1_000006.jpg,1,30.11 15.00-16.00,probe_kostka_1,000006_1796048722.842.jpg,6
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_probe_1_000008.jpg,1,30.11 15.00-16.00,probe_kostka_1,000008_1796048724.742.jpg,8
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_probe_1_000011.jpg,1,30.11 15.00-16.00,probe_kostka_1,000011_1796048727.842.jpg,11
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_probe_1_000014.jpg,1,30.11 15.00-16.00,probe_kostka_1,000014_1796048730.841.jpg,14
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_probe_1_000018.jpg,1,30.11 15.00-16.00,probe_kostka_1,000018_1796048734.841.jpg,18
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_probe_1_000020.jpg,1,30.11 15.00-16.00,probe_kostka_1,000020_1796048736.840.jpg,20
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_probe_1_000023.jpg,1,30.11 15.00-16.00,probe_kostka_1,000023_1796048739.841.jpg,23
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_probe_1_000026.jpg,1,30.11 15.00-16.00,probe_kostka_1,000026_1796048742.840.jpg,26
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000001.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000001_1796048762.358.jpg,1
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000002.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000002_1796048762.939.jpg,2
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000005.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000005_1796048764.339.jpg,5
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000006.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000006_1796048764.938.jpg,6
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000008.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000008_1796048766.139.jpg,8
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000009.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000009_1796048766.439.jpg,9
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000011.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000011_1796048767.538.jpg,11
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000013.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000013_1796048768.439.jpg,13
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000014.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000014_1796048768.935.jpg,14
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000016.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000016_1796048770.039.jpg,16
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000018.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000018_1796048770.938.jpg,18
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000019.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000019_1796048771.538.jpg,19
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000021.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000021_1796048772.437.jpg,21
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000022.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000022_1796048772.937.jpg,22
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000024.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000024_1796048774.138.jpg,24
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000025.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000025_1796048774.438.jpg,25
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000027.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000027_1796048775.538.jpg,27
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000029.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000029_1796048776.438.jpg,29
+S2_2026-11-30_1513-1529_dusk,train,kostka,S2_kostka_bg_1_000030.jpg,0,30.11 15.00-16.00,probe_kostka_brak_1,000030_1796048776.937.jpg,30
+S2_2026-11-30_1513-1529_dusk,test,liscie,S2_liscie_probe_1_000001.jpg,1,30.11 15.00-16.00,probe_liscie_1,000001_1796048954.145.jpg,1
+S2_2026-11-30_1513-1529_dusk,test,liscie,S2_liscie_probe_1_000007.jpg,1,30.11 15.00-16.00,probe_liscie_1,000007_1796048960.323.jpg,7
+S2_2026-11-30_1513-1529_dusk,test,liscie,S2_liscie_probe_1_000010.jpg,1,30.11 15.00-16.00,probe_liscie_1,000010_1796048963.323.jpg,10
+S2_2026-11-30_1513-1529_dusk,test,liscie,S2_liscie_probe_1_000015.jpg,1,30.11 15.00-16.00,probe_liscie_1,000015_1796048968.322.jpg,15
+S2_2026-11-30_1513-1529_dusk,test,liscie,S2_liscie_probe_1_000017.jpg,1,30.11 15.00-16.00,probe_liscie_1,000017_1796048970.222.jpg,17
+S2_2026-11-30_1513-1529_dusk,test,liscie,S2_liscie_bg_1_000001.jpg,0,30.11 15.00-16.00,probe_liscie_brak_1,000001_1796048981.941.jpg,1
+S2_2026-11-30_1513-1529_dusk,test,liscie,S2_liscie_bg_1_000003.jpg,0,30.11 15.00-16.00,probe_liscie_brak_1,000003_1796048984.021.jpg,3
+S2_2026-11-30_1513-1529_dusk,test,liscie,S2_liscie_bg_1_000005.jpg,0,30.11 15.00-16.00,probe_liscie_brak_1,000005_1796048986.021.jpg,5
+S2_2026-11-30_1513-1529_dusk,test,liscie,S2_liscie_bg_1_000007.jpg,0,30.11 15.00-16.00,probe_liscie_brak_1,000007_1796048987.921.jpg,7
+S2_2026-11-30_1513-1529_dusk,test,liscie,S2_liscie_bg_1_000010.jpg,0,30.11 15.00-16.00,probe_liscie_brak_1,000010_1796048991.020.jpg,10
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_probe_1_000001.jpg,1,30.11 15.00-16.00,probe_pasy_1,000001_1796048811.155.jpg,1
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_probe_1_000004.jpg,1,30.11 15.00-16.00,probe_pasy_1,000004_1796048814.235.jpg,4
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_probe_1_000007.jpg,1,30.11 15.00-16.00,probe_pasy_1,000007_1796048817.335.jpg,7
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_probe_1_000011.jpg,1,30.11 15.00-16.00,probe_pasy_1,000011_1796048821.234.jpg,11
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_probe_1_000016.jpg,1,30.11 15.00-16.00,probe_pasy_1,000016_1796048826.333.jpg,16
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_probe_1_000018.jpg,1,30.11 15.00-16.00,probe_pasy_1,000018_1796048828.335.jpg,18
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_probe_1_000021.jpg,1,30.11 15.00-16.00,probe_pasy_1,000021_1796048831.433.jpg,21
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_probe_1_000025.jpg,1,30.11 15.00-16.00,probe_pasy_1,000025_1796048835.333.jpg,25
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_probe_1_000028.jpg,1,30.11 15.00-16.00,probe_pasy_1,000028_1796048838.233.jpg,28
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_probe_1_000031.jpg,1,30.11 15.00-16.00,probe_pasy_1,000031_1796048841.233.jpg,31
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_probe_1_000036.jpg,1,30.11 15.00-16.00,probe_pasy_1,000036_1796048846.232.jpg,36
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000001.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000001_1796048864.651.jpg,1
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000002.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000002_1796048865.331.jpg,2
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000004.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000004_1796048866.430.jpg,4
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000006.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000006_1796048867.431.jpg,6
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000008.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000008_1796048868.231.jpg,8
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000009.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000009_1796048868.830.jpg,9
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000011.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000011_1796048869.931.jpg,11
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000013.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000013_1796048870.730.jpg,13
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000014.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000014_1796048871.230.jpg,14
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000016.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000016_1796048872.430.jpg,16
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000017.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000017_1796048872.730.jpg,17
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000019.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000019_1796048873.730.jpg,19
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000021.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000021_1796048874.730.jpg,21
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000023.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000023_1796048875.830.jpg,23
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000025.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000025_1796048876.730.jpg,25
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000026.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000026_1796048877.330.jpg,26
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000028.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000028_1796048878.430.jpg,28
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000029.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000029_1796048878.730.jpg,29
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000031.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000031_1796048879.730.jpg,31
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000033.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000033_1796048880.829.jpg,33
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000034.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000034_1796048881.329.jpg,34
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000036.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000036_1796048882.330.jpg,36
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000038.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000038_1796048883.430.jpg,38
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000040.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000040_1796048884.429.jpg,40
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000041.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000041_1796048884.730.jpg,41
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000043.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000043_1796048885.729.jpg,43
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000045.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000045_1796048886.829.jpg,45
+S2_2026-11-30_1513-1529_dusk,train,pasy,S2_pasy_bg_1_000047.jpg,0,30.11 15.00-16.00,probe_pasy_brak_1,000047_1796048887.829.jpg,47
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_probe_1_000001.jpg,1,30.11 15.00-16.00,probe_slupek_1,000001_1796048271.713.jpg,1
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_probe_1_000004.jpg,1,30.11 15.00-16.00,probe_slupek_1,000004_1796048274.791.jpg,4
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_probe_1_000008.jpg,1,30.11 15.00-16.00,probe_slupek_1,000008_1796048278.992.jpg,8
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_probe_1_000013.jpg,1,30.11 15.00-16.00,probe_slupek_1,000013_1796048283.792.jpg,13
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_probe_1_000017.jpg,1,30.11 15.00-16.00,probe_slupek_1,000017_1796048287.891.jpg,17
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_probe_1_000020.jpg,1,30.11 15.00-16.00,probe_slupek_1,000020_1796048290.791.jpg,20
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_probe_1_000024.jpg,1,30.11 15.00-16.00,probe_slupek_1,000024_1796048294.890.jpg,24
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_probe_1_000027.jpg,1,30.11 15.00-16.00,probe_slupek_1,000027_1796048297.890.jpg,27
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_probe_1_000029.jpg,1,30.11 15.00-16.00,probe_slupek_1,000029_1796048299.790.jpg,29
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_bg_1_000001.jpg,0,30.11 15.00-16.00,probe_slupek_brak_1,000001_1796048320.308.jpg,1
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_bg_1_000002.jpg,0,30.11 15.00-16.00,probe_slupek_brak_1,000002_1796048320.888.jpg,2
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_bg_1_000004.jpg,0,30.11 15.00-16.00,probe_slupek_brak_1,000004_1796048321.988.jpg,4
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_bg_1_000006.jpg,0,30.11 15.00-16.00,probe_slupek_brak_1,000006_1796048322.988.jpg,6
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_bg_1_000007.jpg,0,30.11 15.00-16.00,probe_slupek_brak_1,000007_1796048323.487.jpg,7
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_bg_1_000009.jpg,0,30.11 15.00-16.00,probe_slupek_brak_1,000009_1796048324.488.jpg,9
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_bg_1_000011.jpg,0,30.11 15.00-16.00,probe_slupek_brak_1,000011_1796048325.488.jpg,11
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_bg_1_000012.jpg,0,30.11 15.00-16.00,probe_slupek_brak_1,000012_1796048325.788.jpg,12
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_bg_1_000014.jpg,0,30.11 15.00-16.00,probe_slupek_brak_1,000014_1796048326.888.jpg,14
+S2_2026-11-30_1513-1529_dusk,test,slupek,S2_slupek_bg_1_000016.jpg,0,30.11 15.00-16.00,probe_slupek_brak_1,000016_1796048327.788.jpg,16
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000001.jpg,1,30.11 15.00-16.00,probe_trawa_2,000001_1796047994.369.jpg,1
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000002.jpg,1,30.11 15.00-16.00,probe_trawa_2,000002_1796047994.608.jpg,2
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000007.jpg,1,30.11 15.00-16.00,probe_trawa_2,000007_1796047997.207.jpg,7
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000008.jpg,1,30.11 15.00-16.00,probe_trawa_2,000008_1796047997.707.jpg,8
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000010.jpg,1,30.11 15.00-16.00,probe_trawa_2,000010_1796047998.707.jpg,10
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000012.jpg,1,30.11 15.00-16.00,probe_trawa_2,000012_1796047999.807.jpg,12
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000013.jpg,1,30.11 15.00-16.00,probe_trawa_2,000013_1796048000.306.jpg,13
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000015.jpg,1,30.11 15.00-16.00,probe_trawa_2,000015_1796048001.206.jpg,15
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000017.jpg,1,30.11 15.00-16.00,probe_trawa_2,000017_1796048002.307.jpg,17
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000018.jpg,1,30.11 15.00-16.00,probe_trawa_2,000018_1796048002.806.jpg,18
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000020.jpg,1,30.11 15.00-16.00,probe_trawa_2,000020_1796048003.806.jpg,20
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000022.jpg,1,30.11 15.00-16.00,probe_trawa_2,000022_1796048004.706.jpg,22
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000024.jpg,1,30.11 15.00-16.00,probe_trawa_2,000024_1796048005.806.jpg,24
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000025.jpg,1,30.11 15.00-16.00,probe_trawa_2,000025_1796048006.305.jpg,25
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000027.jpg,1,30.11 15.00-16.00,probe_trawa_2,000027_1796048007.305.jpg,27
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000029.jpg,1,30.11 15.00-16.00,probe_trawa_2,000029_1796048008.205.jpg,29
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000030.jpg,1,30.11 15.00-16.00,probe_trawa_2,000030_1796048008.705.jpg,30
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000032.jpg,1,30.11 15.00-16.00,probe_trawa_2,000032_1796048009.705.jpg,32
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000034.jpg,1,30.11 15.00-16.00,probe_trawa_2,000034_1796048010.804.jpg,34
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000035.jpg,1,30.11 15.00-16.00,probe_trawa_2,000035_1796048011.304.jpg,35
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000037.jpg,1,30.11 15.00-16.00,probe_trawa_2,000037_1796048012.204.jpg,37
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000039.jpg,1,30.11 15.00-16.00,probe_trawa_2,000039_1796048013.304.jpg,39
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000040.jpg,1,30.11 15.00-16.00,probe_trawa_2,000040_1796048013.704.jpg,40
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000042.jpg,1,30.11 15.00-16.00,probe_trawa_2,000042_1796048014.904.jpg,42
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000044.jpg,1,30.11 15.00-16.00,probe_trawa_2,000044_1796048015.804.jpg,44
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000045.jpg,1,30.11 15.00-16.00,probe_trawa_2,000045_1796048016.204.jpg,45
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000047.jpg,1,30.11 15.00-16.00,probe_trawa_2,000047_1796048017.203.jpg,47
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000049.jpg,1,30.11 15.00-16.00,probe_trawa_2,000049_1796048018.303.jpg,49
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000050.jpg,1,30.11 15.00-16.00,probe_trawa_2,000050_1796048018.803.jpg,50
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000052.jpg,1,30.11 15.00-16.00,probe_trawa_2,000052_1796048019.703.jpg,52
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000053.jpg,1,30.11 15.00-16.00,probe_trawa_2,000053_1796048020.203.jpg,53
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000055.jpg,1,30.11 15.00-16.00,probe_trawa_2,000055_1796048021.203.jpg,55
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000057.jpg,1,30.11 15.00-16.00,probe_trawa_2,000057_1796048022.302.jpg,57
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000058.jpg,1,30.11 15.00-16.00,probe_trawa_2,000058_1796048022.703.jpg,58
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_probe_2_000060.jpg,1,30.11 15.00-16.00,probe_trawa_2,000060_1796048023.803.jpg,60
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000001.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000001_1796048084.336.jpg,1
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000002.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000002_1796048085.116.jpg,2
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000004.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000004_1796048086.115.jpg,4
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000005.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000005_1796048086.416.jpg,5
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000007.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000007_1796048087.416.jpg,7
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000009.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000009_1796048088.517.jpg,9
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000011.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000011_1796048089.517.jpg,11
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000012.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000012_1796048089.916.jpg,12
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000014.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000014_1796048091.017.jpg,14
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000016.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000016_1796048092.018.jpg,16
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000017.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000017_1796048092.417.jpg,17
+S2_2026-11-30_1513-1529_dusk,train,trawa,S2_trawa_bg_1_000019.jpg,0,30.11 15.00-16.00,probe_trawa_brak_1,000019_1796048093.417.jpg,19
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000001.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000001_1796048379.903.jpg,1
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000003.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000003_1796048381.983.jpg,3
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000005.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000005_1796048383.983.jpg,5
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000007.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000007_1796048385.983.jpg,7
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000009.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000009_1796048387.983.jpg,9
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000011.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000011_1796048389.983.jpg,11
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000013.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000013_1796048391.983.jpg,13
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000016.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000016_1796048394.982.jpg,16
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000018.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000018_1796048397.083.jpg,18
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000020.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000020_1796048398.982.jpg,20
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000023.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000023_1796048402.082.jpg,23
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000025.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000025_1796048404.082.jpg,25
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000028.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000028_1796048407.081.jpg,28
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_probe_1_000031.jpg,1,30.11 15.00-16.00,probe_ziemia_1,000031_1796048410.081.jpg,31
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000001.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000001_1796048435.898.jpg,1
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000002.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000002_1796048436.478.jpg,2
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000004.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000004_1796048437.678.jpg,4
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000005.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000005_1796048437.978.jpg,5
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000007.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000007_1796048439.078.jpg,7
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000009.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000009_1796048439.979.jpg,9
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000010.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000010_1796048440.577.jpg,10
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000012.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000012_1796048441.677.jpg,12
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000013.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000013_1796048441.977.jpg,13
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000015.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000015_1796048443.177.jpg,15
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000016.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000016_1796048443.477.jpg,16
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000018.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000018_1796048444.576.jpg,18
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000020.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000020_1796048445.476.jpg,20
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000021.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000021_1796048445.976.jpg,21
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000023.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000023_1796048447.076.jpg,23
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000025.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000025_1796048447.976.jpg,25
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000026.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000026_1796048448.576.jpg,26
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000028.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000028_1796048449.673.jpg,28
+S2_2026-11-30_1513-1529_dusk,train,ziemia,S2_ziemia_bg_1_000029.jpg,0,30.11 15.00-16.00,probe_ziemia_brak_1,000029_1796048449.976.jpg,29
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_probe_1_000001.jpg,1,1.12 14.00-15.00,probe_sesja3_asfalt_1,000001_1796133055.854.jpg,1
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_probe_1_000004.jpg,1,1.12 14.00-15.00,probe_sesja3_asfalt_1,000004_1796133058.853.jpg,4
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_probe_1_000010.jpg,1,1.12 14.00-15.00,probe_sesja3_asfalt_1,000010_1796133064.852.jpg,10
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_probe_1_000014.jpg,1,1.12 14.00-15.00,probe_sesja3_asfalt_1,000014_1796133068.852.jpg,14
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_probe_1_000017.jpg,1,1.12 14.00-15.00,probe_sesja3_asfalt_1,000017_1796133071.852.jpg,17
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_probe_1_000023.jpg,1,1.12 14.00-15.00,probe_sesja3_asfalt_1,000023_1796133077.851.jpg,23
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_probe_1_000025.jpg,1,1.12 14.00-15.00,probe_sesja3_asfalt_1,000025_1796133079.851.jpg,25
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_bg_1_000001.jpg,0,1.12 14.00-15.00,probe_sesja3_asfalt_neg_1,000001_1796133093.050.jpg,1
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_bg_1_000003.jpg,0,1.12 14.00-15.00,probe_sesja3_asfalt_neg_1,000003_1796133094.850.jpg,3
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_bg_1_000010.jpg,0,1.12 14.00-15.00,probe_sesja3_asfalt_neg_1,000010_1796133101.949.jpg,10
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_bg_1_000012.jpg,0,1.12 14.00-15.00,probe_sesja3_asfalt_neg_1,000012_1796133103.849.jpg,12
+S3_2026-12-01_1444-1457_afternoon,train,asfalt,S3_asfalt_bg_1_000018.jpg,0,1.12 14.00-15.00,probe_sesja3_asfalt_neg_1,000018_1796133109.949.jpg,18
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_probe_1_000001.jpg,1,1.12 14.00-15.00,probe_sesja3_chodnik_1,000001_1796132691.319.jpg,1
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_probe_1_000003.jpg,1,1.12 14.00-15.00,probe_sesja3_chodnik_1,000003_1796132692.985.jpg,3
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_probe_1_000006.jpg,1,1.12 14.00-15.00,probe_sesja3_chodnik_1,000006_1796132695.986.jpg,6
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_probe_1_000013.jpg,1,1.12 14.00-15.00,probe_sesja3_chodnik_1,000013_1796132703.085.jpg,13
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_probe_1_000020.jpg,1,1.12 14.00-15.00,probe_sesja3_chodnik_1,000020_1796132710.085.jpg,20
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_probe_1_000024.jpg,1,1.12 14.00-15.00,probe_sesja3_chodnik_1,000024_1796132713.985.jpg,24
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_probe_1_000026.jpg,1,1.12 14.00-15.00,probe_sesja3_chodnik_1,000026_1796132715.986.jpg,26
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_probe_1_000028.jpg,1,1.12 14.00-15.00,probe_sesja3_chodnik_1,000028_1796132718.084.jpg,28
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_bg_1_000001.jpg,0,1.12 14.00-15.00,probe_sesja3_chodnik_neg_1,000001_1796132740.985.jpg,1
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_bg_1_000003.jpg,0,1.12 14.00-15.00,probe_sesja3_chodnik_neg_1,000003_1796132742.884.jpg,3
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_bg_1_000006.jpg,0,1.12 14.00-15.00,probe_sesja3_chodnik_neg_1,000006_1796132745.883.jpg,6
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_bg_1_000008.jpg,0,1.12 14.00-15.00,probe_sesja3_chodnik_neg_1,000008_1796132747.884.jpg,8
+S3_2026-12-01_1444-1457_afternoon,test,chodnik,S3_chodnik_bg_1_000012.jpg,0,1.12 14.00-15.00,probe_sesja3_chodnik_neg_1,000012_1796132751.883.jpg,12
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_probe_1_000001.jpg,1,1.12 14.00-15.00,probe_sesja3_kostka_1,000001_1796132776.383.jpg,1
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_probe_1_000004.jpg,1,1.12 14.00-15.00,probe_sesja3_kostka_1,000004_1796132779.382.jpg,4
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_probe_1_000011.jpg,1,1.12 14.00-15.00,probe_sesja3_kostka_1,000011_1796132786.382.jpg,11
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_probe_1_000013.jpg,1,1.12 14.00-15.00,probe_sesja3_kostka_1,000013_1796132788.382.jpg,13
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_probe_1_000016.jpg,1,1.12 14.00-15.00,probe_sesja3_kostka_1,000016_1796132791.382.jpg,16
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_probe_1_000028.jpg,1,1.12 14.00-15.00,probe_sesja3_kostka_1,000028_1796132803.381.jpg,28
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_probe_1_000031.jpg,1,1.12 14.00-15.00,probe_sesja3_kostka_1,000031_1796132806.381.jpg,31
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_probe_1_000034.jpg,1,1.12 14.00-15.00,probe_sesja3_kostka_1,000034_1796132809.381.jpg,34
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_bg_1_000001.jpg,0,1.12 14.00-15.00,probe_sesja3_kostka_neg_1,000001_1796132818.981.jpg,1
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_bg_1_000008.jpg,0,1.12 14.00-15.00,probe_sesja3_kostka_neg_1,000008_1796132825.980.jpg,8
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_bg_1_000010.jpg,0,1.12 14.00-15.00,probe_sesja3_kostka_neg_1,000010_1796132827.881.jpg,10
+S3_2026-12-01_1444-1457_afternoon,val,kostka,S3_kostka_bg_1_000012.jpg,0,1.12 14.00-15.00,probe_sesja3_kostka_neg_1,000012_1796132829.980.jpg,12
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000001.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000001_1796133252.658.jpg,1
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000005.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000005_1796133256.836.jpg,5
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000007.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000007_1796133258.836.jpg,7
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000009.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000009_1796133260.736.jpg,9
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000012.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000012_1796133263.836.jpg,12
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000014.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000014_1796133265.736.jpg,14
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000017.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000017_1796133268.736.jpg,17
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000020.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000020_1796133271.735.jpg,20
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000022.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000022_1796133273.735.jpg,22
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000027.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000027_1796133278.735.jpg,27
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000032.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000032_1796133283.734.jpg,32
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_probe_1_000034.jpg,1,1.12 14.00-15.00,probe_sesja3_piasek_1,000034_1796133285.734.jpg,34
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_bg_1_000001.jpg,0,1.12 14.00-15.00,probe_sesja3_piasek_neg_1,000001_1796133292.353.jpg,1
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_bg_1_000004.jpg,0,1.12 14.00-15.00,probe_sesja3_piasek_neg_1,000004_1796133295.334.jpg,4
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_bg_1_000009.jpg,0,1.12 14.00-15.00,probe_sesja3_piasek_neg_1,000009_1796133300.433.jpg,9
+S3_2026-12-01_1444-1457_afternoon,train,piasek,S3_piasek_bg_1_000012.jpg,0,1.12 14.00-15.00,probe_sesja3_piasek_neg_1,000012_1796133303.433.jpg,12
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_probe_1_000001.jpg,1,1.12 14.00-15.00,probe_sesja3_przeszkoda_1,000001_1796133402.126.jpg,1
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_probe_1_000003.jpg,1,1.12 14.00-15.00,probe_sesja3_przeszkoda_1,000003_1796133404.025.jpg,3
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_probe_1_000007.jpg,1,1.12 14.00-15.00,probe_sesja3_przeszkoda_1,000007_1796133408.025.jpg,7
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_probe_1_000014.jpg,1,1.12 14.00-15.00,probe_sesja3_przeszkoda_1,000014_1796133415.124.jpg,14
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_probe_1_000018.jpg,1,1.12 14.00-15.00,probe_sesja3_przeszkoda_1,000018_1796133419.124.jpg,18
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_probe_1_000022.jpg,1,1.12 14.00-15.00,probe_sesja3_przeszkoda_1,000022_1796133423.034.jpg,22
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_probe_1_000025.jpg,1,1.12 14.00-15.00,probe_sesja3_przeszkoda_1,000025_1796133426.123.jpg,25
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_probe_1_000030.jpg,1,1.12 14.00-15.00,probe_sesja3_przeszkoda_1,000030_1796133431.123.jpg,30
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_probe_1_000034.jpg,1,1.12 14.00-15.00,probe_sesja3_przeszkoda_1,000034_1796133435.123.jpg,34
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_probe_1_000037.jpg,1,1.12 14.00-15.00,probe_sesja3_przeszkoda_1,000037_1796133438.122.jpg,37
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_bg_1_000001.jpg,0,1.12 14.00-15.00,probe_sesja3_przeszkoda_neg_1,000001_1796133445.822.jpg,1
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_bg_1_000003.jpg,0,1.12 14.00-15.00,probe_sesja3_przeszkoda_neg_1,000003_1796133447.821.jpg,3
+S3_2026-12-01_1444-1457_afternoon,train,przeszkoda,S3_przeszkoda_bg_1_000009.jpg,0,1.12 14.00-15.00,probe_sesja3_przeszkoda_neg_1,000009_1796133453.821.jpg,9
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_probe_1_000001.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa2_1,000001_1796133166.944.jpg,1
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_probe_1_000004.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa2_1,000004_1796133169.943.jpg,4
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_probe_1_000006.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa2_1,000006_1796133171.845.jpg,6
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_probe_1_000009.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa2_1,000009_1796133174.940.jpg,9
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_probe_1_000011.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa2_1,000011_1796133176.944.jpg,11
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_probe_1_000016.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa2_1,000016_1796133181.942.jpg,16
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_probe_1_000018.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa2_1,000018_1796133183.942.jpg,18
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_probe_1_000023.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa2_1,000023_1796133188.942.jpg,23
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_probe_1_000026.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa2_1,000026_1796133191.942.jpg,26
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_probe_1_000028.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa2_1,000028_1796133193.942.jpg,28
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_bg_1_000001.jpg,0,1.12 14.00-15.00,probe_sesja3_trawa2_neg_1,000001_1796133209.140.jpg,1
+S3_2026-12-01_1444-1457_afternoon,test,trawa2,S3_trawa2_bg_1_000005.jpg,0,1.12 14.00-15.00,probe_sesja3_trawa2_neg_1,000005_1796133213.041.jpg,5
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_probe_1_000001.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa_1,000001_1796132853.979.jpg,1
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_probe_1_000004.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa_1,000004_1796132856.879.jpg,4
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_probe_1_000008.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa_1,000008_1796132860.978.jpg,8
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_probe_1_000010.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa_1,000010_1796132862.977.jpg,10
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_probe_1_000018.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa_1,000018_1796132870.976.jpg,18
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_probe_1_000023.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa_1,000023_1796132875.975.jpg,23
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_probe_1_000028.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa_1,000028_1796132880.974.jpg,28
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_probe_1_000032.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa_1,000032_1796132884.974.jpg,32
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_probe_1_000035.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa_1,000035_1796132888.073.jpg,35
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_probe_1_000038.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa_1,000038_1796132890.973.jpg,38
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_probe_1_000040.jpg,1,1.12 14.00-15.00,probe_sesja3_trawa_1,000040_1796132892.972.jpg,40
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_bg_1_000001.jpg,0,1.12 14.00-15.00,probe_sesja3_trawa_neg_1,000001_1796132903.471.jpg,1
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_bg_1_000005.jpg,0,1.12 14.00-15.00,probe_sesja3_trawa_neg_1,000005_1796132907.470.jpg,5
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_bg_1_000008.jpg,0,1.12 14.00-15.00,probe_sesja3_trawa_neg_1,000008_1796132910.470.jpg,8
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_bg_1_000012.jpg,0,1.12 14.00-15.00,probe_sesja3_trawa_neg_1,000012_1796132914.469.jpg,12
+S3_2026-12-01_1444-1457_afternoon,train,trawa,S3_trawa_bg_1_000014.jpg,0,1.12 14.00-15.00,probe_sesja3_trawa_neg_1,000014_1796132916.469.jpg,14
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_probe_1_000001.jpg,1,1.12 14.00-15.00,probe_sesja3_ziemia_1,000001_1796132959.064.jpg,1
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_probe_1_000003.jpg,1,1.12 14.00-15.00,probe_sesja3_ziemia_1,000003_1796132960.964.jpg,3
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_probe_1_000008.jpg,1,1.12 14.00-15.00,probe_sesja3_ziemia_1,000008_1796132966.063.jpg,8
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_probe_1_000014.jpg,1,1.12 14.00-15.00,probe_sesja3_ziemia_1,000014_1796132972.062.jpg,14
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_probe_1_000022.jpg,1,1.12 14.00-15.00,probe_sesja3_ziemia_1,000022_1796132980.061.jpg,22
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_probe_1_000030.jpg,1,1.12 14.00-15.00,probe_sesja3_ziemia_1,000030_1796132988.060.jpg,30
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_probe_1_000032.jpg,1,1.12 14.00-15.00,probe_sesja3_ziemia_1,000032_1796132990.060.jpg,32
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_probe_1_000034.jpg,1,1.12 14.00-15.00,probe_sesja3_ziemia_1,000034_1796132992.060.jpg,34
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_bg_1_000001.jpg,0,1.12 14.00-15.00,probe_sesja3_ziemia_neg_1,000001_1796133002.781.jpg,1
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_bg_1_000007.jpg,0,1.12 14.00-15.00,probe_sesja3_ziemia_neg_1,000007_1796133008.759.jpg,7
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_bg_1_000012.jpg,0,1.12 14.00-15.00,probe_sesja3_ziemia_neg_1,000012_1796133013.859.jpg,12
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_bg_1_000014.jpg,0,1.12 14.00-15.00,probe_sesja3_ziemia_neg_1,000014_1796133015.858.jpg,14
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_bg_1_000016.jpg,0,1.12 14.00-15.00,probe_sesja3_ziemia_neg_1,000016_1796133017.857.jpg,16
+S3_2026-12-01_1444-1457_afternoon,train,ziemia,S3_ziemia_bg_1_000018.jpg,0,1.12 14.00-15.00,probe_sesja3_ziemia_neg_1,000018_1796133019.858.jpg,18
+S4_2026-12-02_1038-1053_morning,test,asfalt_1,S4_asfalt_probe_1_000001.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_1,000001_1796204290.551.jpg,1
+S4_2026-12-02_1038-1053_morning,test,asfalt_1,S4_asfalt_probe_1_000008.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_1,000008_1796204297.352.jpg,8
+S4_2026-12-02_1038-1053_morning,test,asfalt_1,S4_asfalt_probe_1_000011.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_1,000011_1796204300.451.jpg,11
+S4_2026-12-02_1038-1053_morning,test,asfalt_1,S4_asfalt_probe_1_000013.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_1,000013_1796204302.452.jpg,13
+S4_2026-12-02_1038-1053_morning,test,asfalt_1,S4_asfalt_probe_1_000017.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_1,000017_1796204306.451.jpg,17
+S4_2026-12-02_1038-1053_morning,test,asfalt_1,S4_asfalt_probe_1_000023.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_1,000023_1796204312.452.jpg,23
+S4_2026-12-02_1038-1053_morning,test,asfalt_1,S4_asfalt_probe_1_000026.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_1,000026_1796204315.451.jpg,26
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000001.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000001_1796204409.395.jpg,1
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000002.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000002_1796204409.894.jpg,2
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000004.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000004_1796204410.892.jpg,4
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000007.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000007_1796204412.490.jpg,7
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000008.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000008_1796204412.890.jpg,8
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000010.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000010_1796204413.888.jpg,10
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000011.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000011_1796204414.387.jpg,11
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000013.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000013_1796204415.386.jpg,13
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000014.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000014_1796204415.885.jpg,14
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000016.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000016_1796204416.984.jpg,16
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000017.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000017_1796204417.383.jpg,17
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000019.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000019_1796204418.382.jpg,19
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000020.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000020_1796204418.881.jpg,20
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000022.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000022_1796204419.880.jpg,22
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000023.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000023_1796204420.379.jpg,23
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000026.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000026_1796204421.879.jpg,26
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000027.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000027_1796204422.377.jpg,27
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000029.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000029_1796204423.376.jpg,29
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000031.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000031_1796204424.375.jpg,31
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000032.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000032_1796204424.876.jpg,32
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000041.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000041_1796204429.370.jpg,41
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000042.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000042_1796204429.869.jpg,42
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000044.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000044_1796204430.867.jpg,44
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000046.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000046_1796204431.864.jpg,46
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_probe_2_000054.jpg,1,2.12 10.00-11.00,probe_sesja4_asfalt_2,000054_1796204435.865.jpg,54
+S4_2026-12-02_1038-1053_morning,test,asfalt_1,S4_asfalt_bg_1_000001.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_asfalt_1,000001_1796204348.571.jpg,1
+S4_2026-12-02_1038-1053_morning,test,asfalt_1,S4_asfalt_bg_1_000003.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_asfalt_1,000003_1796204350.552.jpg,3
+S4_2026-12-02_1038-1053_morning,test,asfalt_1,S4_asfalt_bg_1_000006.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_asfalt_1,000006_1796204353.552.jpg,6
+S4_2026-12-02_1038-1053_morning,test,asfalt_1,S4_asfalt_bg_1_000010.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_asfalt_1,000010_1796204357.652.jpg,10
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_bg_2_000001.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_asfalt_2,000001_1796204448.952.jpg,1
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_bg_2_000003.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_asfalt_2,000003_1796204450.950.jpg,3
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_bg_2_000006.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_asfalt_2,000006_1796204453.951.jpg,6
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_bg_2_000008.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_asfalt_2,000008_1796204455.950.jpg,8
+S4_2026-12-02_1038-1053_morning,train,asfalt_2,S4_asfalt_bg_2_000011.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_asfalt_2,000011_1796204458.948.jpg,11
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000001.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000001_1796204804.210.jpg,1
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000002.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000002_1796204804.701.jpg,2
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000004.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000004_1796204805.701.jpg,4
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000006.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000006_1796204806.601.jpg,6
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000008.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000008_1796204807.701.jpg,8
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000009.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000009_1796204808.101.jpg,9
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000011.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000011_1796204809.201.jpg,11
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000012.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000012_1796204809.601.jpg,12
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000014.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000014_1796204810.700.jpg,14
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000016.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000016_1796204811.701.jpg,16
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000017.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000017_1796204812.200.jpg,17
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000019.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000019_1796204813.201.jpg,19
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_bg_1_000021.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_liscie_1,000021_1796204814.200.jpg,21
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000001.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000001_1796204934.090.jpg,1
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000002.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000002_1796204934.591.jpg,2
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000004.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000004_1796204935.590.jpg,4
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000006.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000006_1796204936.590.jpg,6
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000008.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000008_1796204937.590.jpg,8
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000009.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000009_1796204938.089.jpg,9
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000011.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000011_1796204939.089.jpg,11
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000012.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000012_1796204939.589.jpg,12
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000014.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000014_1796204940.589.jpg,14
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000016.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000016_1796204941.589.jpg,16
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000018.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000018_1796204942.589.jpg,18
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000020.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000020_1796204943.589.jpg,20
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_bg_1_000021.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_slupek_1,000021_1796204944.088.jpg,21
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000001.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000001_1796204691.318.jpg,1
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000002.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000002_1796204691.817.jpg,2
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000004.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000004_1796204692.817.jpg,4
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000006.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000006_1796204693.817.jpg,6
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000008.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000008_1796204694.816.jpg,8
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000009.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000009_1796204695.316.jpg,9
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000011.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000011_1796204696.316.jpg,11
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000012.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000012_1796204696.816.jpg,12
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000014.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000014_1796204697.816.jpg,14
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000016.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000016_1796204698.815.jpg,16
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000018.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000018_1796204699.815.jpg,18
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_bg_1_000020.jpg,0,2.12 10.00-11.00,probe_sesja4_brak_trawa_1,000020_1796204700.814.jpg,20
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000001.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000001_1796204616.431.jpg,1
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000002.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000002_1796204616.931.jpg,2
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000004.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000004_1796204617.931.jpg,4
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000006.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000006_1796204618.930.jpg,6
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000008.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000008_1796204619.930.jpg,8
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000010.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000010_1796204621.031.jpg,10
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000011.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000011_1796204621.430.jpg,11
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000013.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000013_1796204622.430.jpg,13
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000014.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000014_1796204622.929.jpg,14
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000016.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000016_1796204623.929.jpg,16
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000017.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000017_1796204624.429.jpg,17
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000019.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000019_1796204625.429.jpg,19
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000021.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000021_1796204626.429.jpg,21
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000023.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000023_1796204627.429.jpg,23
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_bg_1_000024.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_brak_ziemia_1,000024_1796204627.929.jpg,24
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000001.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000001_1796204764.902.jpg,1
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000002.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000002_1796204765.401.jpg,2
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000004.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000004_1796204766.400.jpg,4
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000006.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000006_1796204767.400.jpg,6
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000008.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000008_1796204768.400.jpg,8
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000010.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000010_1796204769.400.jpg,10
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000012.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000012_1796204770.401.jpg,12
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000013.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000013_1796204770.900.jpg,13
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000015.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000015_1796204771.900.jpg,15
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000017.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000017_1796204772.901.jpg,17
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000018.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000018_1796204773.400.jpg,18
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000020.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000020_1796204774.400.jpg,20
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000022.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000022_1796204775.400.jpg,22
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000024.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000024_1796204776.400.jpg,24
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000026.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000026_1796204777.401.jpg,26
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000028.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000028_1796204778.401.jpg,28
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000030.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000030_1796204779.401.jpg,30
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000031.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000031_1796204779.900.jpg,31
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000033.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000033_1796204780.901.jpg,33
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000035.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000035_1796204781.801.jpg,35
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000037.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000037_1796204782.900.jpg,37
+S4_2026-12-02_1038-1053_morning,train,liscie,S4_liscie_probe_1_000039.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_liscie_1,000039_1796204783.901.jpg,39
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000001.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000001_1796205119.857.jpg,1
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000002.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000002_1796205120.457.jpg,2
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000004.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000004_1796205121.357.jpg,4
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000006.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000006_1796205122.257.jpg,6
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000008.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000008_1796205123.356.jpg,8
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000010.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000010_1796205124.257.jpg,10
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000012.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000012_1796205125.356.jpg,12
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000014.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000014_1796205126.355.jpg,14
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000016.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000016_1796205127.355.jpg,16
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000017.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000017_1796205127.855.jpg,17
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000019.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000019_1796205128.856.jpg,19
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000021.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000021_1796205129.855.jpg,21
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000023.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000023_1796205130.855.jpg,23
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000024.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000024_1796205131.354.jpg,24
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000026.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000026_1796205132.454.jpg,26
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000028.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000028_1796205133.354.jpg,28
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000029.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000029_1796205133.954.jpg,29
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000031.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000031_1796205134.854.jpg,31
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000032.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000032_1796205135.354.jpg,32
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000034.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000034_1796205136.353.jpg,34
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000035.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000035_1796205136.853.jpg,35
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000037.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000037_1796205137.854.jpg,37
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000039.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000039_1796205138.853.jpg,39
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000041.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000041_1796205139.853.jpg,41
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000042.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000042_1796205140.353.jpg,42
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_probe_1_000044.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_1,000044_1796205141.353.jpg,44
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_1_000012.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_1,000012_1796205165.147.jpg,12
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_1_000014.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_1,000014_1796205166.147.jpg,14
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_1_000016.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_1,000016_1796205167.148.jpg,16
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_1_000017.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_1,000017_1796205167.647.jpg,17
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_1_000019.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_1,000019_1796205168.647.jpg,19
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_1_000020.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_1,000020_1796205169.147.jpg,20
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_2_000002.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_2,000002_1796205182.045.jpg,2
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_2_000004.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_2,000004_1796205183.144.jpg,4
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_2_000005.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_2,000005_1796205183.544.jpg,5
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_2_000007.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_2,000007_1796205184.544.jpg,7
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_2_000008.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_2,000008_1796205185.043.jpg,8
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_2_000010.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_2,000010_1796205186.043.jpg,10
+S4_2026-12-02_1038-1053_morning,train,parking,S4_niebieskie_bg_2_000012.jpg,0,2.12 10.00-11.00 part II,probe_sesja4_niebieskie_brak_2,000012_1796205187.043.jpg,12
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000001.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000001_1796204906.694.jpg,1
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000002.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000002_1796204907.194.jpg,2
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000004.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000004_1796204908.194.jpg,4
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000006.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000006_1796204909.194.jpg,6
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000007.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000007_1796204909.693.jpg,7
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000009.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000009_1796204910.693.jpg,9
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000010.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000010_1796204911.193.jpg,10
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000012.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000012_1796204912.193.jpg,12
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000014.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000014_1796204913.193.jpg,14
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000016.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000016_1796204914.192.jpg,16
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000018.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000018_1796204915.193.jpg,18
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000020.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000020_1796204916.193.jpg,20
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000022.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000022_1796204917.192.jpg,22
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000024.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000024_1796204918.192.jpg,24
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000026.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000026_1796204919.192.jpg,26
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000027.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000027_1796204919.691.jpg,27
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000029.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000029_1796204920.692.jpg,29
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000031.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000031_1796204921.691.jpg,31
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000032.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000032_1796204922.191.jpg,32
+S4_2026-12-02_1038-1053_morning,val,slupek_1,S4_slupek_probe_1_000034.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_slupek_1,000034_1796204923.192.jpg,34
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000002.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000002_1796204649.326.jpg,2
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000004.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000004_1796204650.326.jpg,4
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000005.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000005_1796204650.825.jpg,5
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000009.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000009_1796204652.825.jpg,9
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000011.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000011_1796204653.824.jpg,11
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000013.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000013_1796204654.924.jpg,13
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000014.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000014_1796204655.324.jpg,14
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000016.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000016_1796204656.324.jpg,16
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000018.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000018_1796204657.327.jpg,18
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000021.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000021_1796204658.824.jpg,21
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000023.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000023_1796204659.823.jpg,23
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000024.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000024_1796204660.323.jpg,24
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000026.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000026_1796204661.323.jpg,26
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000028.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000028_1796204662.323.jpg,28
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000029.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000029_1796204662.823.jpg,29
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000031.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000031_1796204663.823.jpg,31
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000032.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000032_1796204664.322.jpg,32
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000034.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000034_1796204665.323.jpg,34
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000036.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000036_1796204666.322.jpg,36
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000037.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000037_1796204666.822.jpg,37
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000039.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000039_1796204667.822.jpg,39
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000040.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000040_1796204668.321.jpg,40
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000042.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000042_1796204669.321.jpg,42
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000045.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000045_1796204670.821.jpg,45
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000047.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000047_1796204671.821.jpg,47
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000048.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000048_1796204672.321.jpg,48
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000050.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000050_1796204673.320.jpg,50
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000052.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000052_1796204674.321.jpg,52
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000053.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000053_1796204674.821.jpg,53
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000055.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000055_1796204675.820.jpg,55
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000057.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000057_1796204676.821.jpg,57
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000059.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000059_1796204677.820.jpg,59
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000061.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000061_1796204678.820.jpg,61
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000064.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000064_1796204680.319.jpg,64
+S4_2026-12-02_1038-1053_morning,train,trawa,S4_trawa_probe_1_000066.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_trawa_1,000066_1796204681.319.jpg,66
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000001.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000001_1796204578.034.jpg,1
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000002.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000002_1796204578.534.jpg,2
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000004.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000004_1796204579.534.jpg,4
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000006.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000006_1796204580.435.jpg,6
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000008.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000008_1796204581.533.jpg,8
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000010.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000010_1796204582.534.jpg,10
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000012.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000012_1796204583.534.jpg,12
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000014.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000014_1796204584.533.jpg,14
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000015.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000015_1796204584.937.jpg,15
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000017.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000017_1796204586.034.jpg,17
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000018.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000018_1796204586.534.jpg,18
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000020.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000020_1796204587.632.jpg,20
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000021.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000021_1796204588.033.jpg,21
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000023.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000023_1796204589.034.jpg,23
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000025.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000025_1796204590.033.jpg,25
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000027.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000027_1796204591.034.jpg,27
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000029.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000029_1796204592.033.jpg,29
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000030.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000030_1796204592.533.jpg,30
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000032.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000032_1796204593.533.jpg,32
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000034.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000034_1796204594.533.jpg,34
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000035.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000035_1796204595.033.jpg,35
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000037.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000037_1796204596.033.jpg,37
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000039.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000039_1796204597.033.jpg,39
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000041.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000041_1796204598.033.jpg,41
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000043.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000043_1796204599.033.jpg,43
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000044.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000044_1796204599.532.jpg,44
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000046.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000046_1796204600.533.jpg,46
+S4_2026-12-02_1038-1053_morning,train,ziemia,S4_ziemia_probe_1_000048.jpg,1,2.12 10.00-11.00 part II,probe_sesja4_ziemia_1,000048_1796204601.533.jpg,48

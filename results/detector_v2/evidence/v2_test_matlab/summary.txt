@@ -1,0 +1,20 @@
+test: 193 photos  conf>=0.25
+TOTAL: 122/128 markers found, 1/65 false alarms on photos with no marker
+{'ok_neg': 64, 'hit': 105, 'false_pos': 1, 'loose': 17, 'miss': 6}
+  S2: {'ok_neg': 30, 'hit': 36, 'false_pos': 1, 'loose': 1, 'miss': 3}
+  S3: {'ok_neg': 20, 'hit': 57}
+  S4: {'ok_neg': 14, 'loose': 16, 'hit': 12, 'miss': 3}
+    S2_liscie_bg_1: {'ok_neg': 14}
+    S2_liscie_probe_1: {'hit': 15}
+    S2_slupek_bg_1: {'ok_neg': 16, 'false_pos': 1}
+    S2_slupek_probe_1: {'hit': 21, 'loose': 1, 'miss': 3}
+    S3_chodnik_bg_1: {'ok_neg': 13}
+    S3_chodnik_probe_1: {'hit': 28}
+    S3_trawa2_bg_1: {'ok_neg': 7}
+    S3_trawa2_probe_1: {'hit': 29}
+    S4_asfalt_bg_1: {'ok_neg': 14}
+    S4_asfalt_probe_1: {'loose': 16, 'hit': 12, 'miss': 3}
+  original photos: {'ok_neg': 39, 'hit': 72, 'loose': 17, 'miss': 3}  found 89/92 markers, median IoU 0.72
+  recovered photos (v1-drafted labels): {'ok_neg': 25, 'hit': 33, 'false_pos': 1, 'miss': 3}  found 33/36 markers, median IoU 0.89
+IoU of found markers: median 0.81, p10 0.45
+centre error of found markers (px, photo 507x380): median 0.9, p90 3.1, max 12.7

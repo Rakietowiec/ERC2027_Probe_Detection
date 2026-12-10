@@ -1,0 +1,9 @@
+test: 226 photos  conf>=0.25
+{'miss': 38, 'ok_neg': 64, 'hit': 105, 'false_pos': 1, 'loose': 18}
+  S1: {'miss': 33}
+  S2: {'ok_neg': 30, 'hit': 37, 'false_pos': 1, 'loose': 1, 'miss': 2}
+  S3: {'ok_neg': 20, 'hit': 57}
+  S4: {'ok_neg': 14, 'loose': 17, 'hit': 11, 'miss': 3}
+  original photos: {'miss': 31, 'ok_neg': 39, 'hit': 71, 'loose': 18}  found 89/120 markers, median IoU 0.72
+  recovered photos (v1-drafted labels): {'miss': 7, 'ok_neg': 25, 'hit': 34, 'false_pos': 1}  found 34/41 markers, median IoU 0.89
+IoU of found markers: median 0.82, p10 0.44

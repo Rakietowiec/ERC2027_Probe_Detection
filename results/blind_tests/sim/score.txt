@@ -1,0 +1,12 @@
+== layout L1  true probes (N,E from marker): (+0.02,-0.97)  (+0.76,-0.60)  (+0.60,+0.37)
+   v1       reported 3: correct 2, false 1, missed 1, errors 17.8 cm, 48.0 cm
+   v2       reported 3: correct 3, false 0, missed 0, errors 0.5 cm, 0.9 cm, 1.7 cm
+== layout L2  true probes (N,E from marker): (-1.38,+0.77)  (+0.87,+1.47)  (+0.41,-0.45)
+   v1       reported 3: correct 1, false 2, missed 2, errors 9.1 cm
+   v2       reported 3: correct 3, false 0, missed 0, errors 0.7 cm, 8.2 cm, 10.2 cm
+== layout L3  true probes (N,E from marker): (-0.68,+0.16)  (+0.52,-0.84)  (-0.89,+1.35)
+   v1       reported 3: correct 1, false 2, missed 2, errors 48.6 cm
+   v2       reported 3: correct 3, false 0, missed 0, errors 0.9 cm, 2.5 cm, 9.6 cm
+== total
+   v1       correct 4, false 5, missed 5, median error 32.9 cm, max 48.6 cm
+   v2       correct 9, false 0, missed 0, median error 1.7 cm, max 10.2 cm
